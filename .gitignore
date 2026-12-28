@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+history/runs/*.json
+history/history.jsonl
+
+node_modules/
